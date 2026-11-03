@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.so binary
+*.apk binary
+*.jar binary
+*.bin binary
+*.img binary
+*.ta binary
+proprietary/vendor/bin/** -text

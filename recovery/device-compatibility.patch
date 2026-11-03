@@ -1,0 +1,31 @@
+--- a/device/xiaomi/emerald/device.mk
++++ b/device/xiaomi/emerald/device.mk
+@@ -152,19 +152,8 @@
+ PRODUCT_COPY_FILES += \
+     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
+ 
+-# IMS
+-PRODUCT_BOOT_JARS += \
+-    mediatek-common \
+-    mediatek-ims-base \
+-    mediatek-ims-common \
+-    mediatek-framework \
+-    mediatek-telecom-common \
+-    mediatek-telephony-base \
+-    mediatek-telephony-common \
+-    mediatek-ims-extension-plugin
+-
+-PRODUCT_COPY_FILES += \
+-    $(LOCAL_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.ims.xml \
++# IMS (the recovered ROM uses vendor/mediatek/ims, inherited below)
++PRODUCT_COPY_FILES += \
+     frameworks/native/data/etc/android.software.sip.voip.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.sip.voip.xml
+ 
+ # Gatekeeper
+@@ -421,3 +410,6 @@
+ 
+ # Inherit the proprietary files
+ $(call inherit-product, vendor/xiaomi/emerald/emerald-vendor.mk)
++
++# Match the standalone IMS implementation present in the recovered ROM.
++$(call inherit-product, vendor/mediatek/ims/ims.mk)

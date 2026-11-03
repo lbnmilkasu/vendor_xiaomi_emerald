@@ -1,0 +1,107 @@
+[
+  {
+    "path": "oldrom/boot.img",
+    "bytes": 67108864,
+    "sha256": "5bca7b9f2c26cbc625f8bff0d19cbf9e396e542cfe730a1d7528917f847feead"
+  },
+  {
+    "path": "oldrom/dpm.img",
+    "bytes": 151552,
+    "sha256": "19dbcf91f681fb20faf08dfcc89cbba42ee671449675cec736ff36ed22762e20"
+  },
+  {
+    "path": "oldrom/gz.img",
+    "bytes": 2695168,
+    "sha256": "dd8c12a6267423d566fb6a21a0de355b70de3519a492cc7229b7cf16d4cdaa06"
+  },
+  {
+    "path": "oldrom/lk.img",
+    "bytes": 2781184,
+    "sha256": "1c8d16be7b5ff974251368bc933244fc252b109f5b8d9642e6c4ee7d39768abd"
+  },
+  {
+    "path": "oldrom/mcupm.img",
+    "bytes": 131072,
+    "sha256": "9b2731e9475329bfd56d89c8830c58547e0fee5f7200531e882ffb3fcce6c024"
+  },
+  {
+    "path": "oldrom/md1img.img",
+    "bytes": 52944896,
+    "sha256": "ea55e63bbdd9315a46511ac160893d4628a96cff266fd84be1ad6f8d25fa715c"
+  },
+  {
+    "path": "oldrom/pi_img.img",
+    "bytes": 16384,
+    "sha256": "bb50bc9122ac83e6ac53ddbb1deb41928f01e04cac74a893c1eec525a980ba16"
+  },
+  {
+    "path": "oldrom/preloader_raw.img",
+    "bytes": 368640,
+    "sha256": "2dd7a6ff0392841a1bc0cbc36b45650a767eb1bb08f41b4918ecea3a88005676"
+  },
+  {
+    "path": "oldrom/product.img",
+    "bytes": 1858035712,
+    "sha256": "f662b0349bbc59718204cf93a6c2909c4ab312e915e8c22d514362b78923b50b"
+  },
+  {
+    "path": "oldrom/scp.img",
+    "bytes": 1433600,
+    "sha256": "e18eaef239763925abbded162cae1526fec323a4cd10f83b720907004b58cc5a"
+  },
+  {
+    "path": "oldrom/spmfw.img",
+    "bytes": 16384,
+    "sha256": "0be0dc41352ca27bc4ec2dcffcd0085829cc480e44a3c988294feb1cc1e54c77"
+  },
+  {
+    "path": "oldrom/sspm.img",
+    "bytes": 724992,
+    "sha256": "6370598038938e1fcaebb389d4e1c541ced44ffbab28fc0731fe6e37e641ab5f"
+  },
+  {
+    "path": "oldrom/system.img",
+    "bytes": 1131663360,
+    "sha256": "1e27a8c345a3ed94ab379af79a412f534ce3b1c30a6beaea327937435606fb76"
+  },
+  {
+    "path": "oldrom/system_ext.img",
+    "bytes": 1385291776,
+    "sha256": "405b443ec80b231042ec682a7acf9e20a24eaacf273c8a8ecd85db35d452e44f"
+  },
+  {
+    "path": "oldrom/tee.img",
+    "bytes": 3301376,
+    "sha256": "89ea1f908f8357f9fa8e9942d7f97040c7982f1ebb361afbab7047f6a2dfa34b"
+  },
+  {
+    "path": "oldrom/vbmeta.img",
+    "bytes": 8192,
+    "sha256": "b3b5b54d013a959a44809a4f475bbd4749e47dac472d44141c5bd5e74c7fb04b"
+  },
+  {
+    "path": "oldrom/vbmeta_system.img",
+    "bytes": 4096,
+    "sha256": "a8f7ce794ae98364b594d4de85f53c6fe9076a522865d08e485ceef331dc5332"
+  },
+  {
+    "path": "oldrom/vbmeta_vendor.img",
+    "bytes": 4096,
+    "sha256": "ccd4909fdb8d023ba378baf8b91fc0d890a9548b495456ae84463d911ca1413e"
+  },
+  {
+    "path": "oldrom/vendor.img",
+    "bytes": 520593408,
+    "sha256": "2678c32ef19c65a7ba1ee20e411acfe2aef7d5a626098e567e7d7f33e737e44d"
+  },
+  {
+    "path": "oldrom/vendor_boot.img",
+    "bytes": 67108864,
+    "sha256": "0994f1a30fd13b83b26acf3c31b18bae182c31ada7a15b3f00f814120a66bc4c"
+  },
+  {
+    "path": "oldrom/vendor_dlkm.img",
+    "bytes": 11497472,
+    "sha256": "e122fbbb4f2fcbf3dfcca5c0b7416db1ed4af131a80d3bf078eb1e92b0f5c105"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "ims": [
+    {
+      "path": "oldrom-dump/system/system/priv-app/ImsService/ImsService.apk",
+      "classes_sha256": "d221cb376a273a65facaf8b0f00865e00471094567dff95f604436b7b22a92bc"
+    },
+    {
+      "path": "tree/vendor/mediatek/ims/proprietary/system/priv-app/ImsService/ImsService.apk",
+      "classes_sha256": "d221cb376a273a65facaf8b0f00865e00471094567dff95f604436b7b22a92bc"
+    }
+  ],
+  "kernel": {
+    "git_head_kernel_sha256": "305e1d84c57a8688139173c87429f613b7a526d0b22ed070ef252af5335eee2b",
+    "oldrom_boot_kernel_sha256": "305e1d84c57a8688139173c87429f613b7a526d0b22ed070ef252af5335eee2b",
+    "kernel_bytes_equal": true,
+    "kernel_worktree_has_Image_gz": false
+  }
+}

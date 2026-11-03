@@ -1,0 +1,9 @@
+{
+  "provenance_files": 1969,
+  "blob_files": 1958,
+  "firmware_files": 11,
+  "build_blob_references": 1958,
+  "modules": 1234,
+  "errors": [],
+  "scope": "Static verification only; not an Android build or device boot test."
+}

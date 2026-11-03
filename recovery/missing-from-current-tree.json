@@ -1,0 +1,182 @@
+[
+  {
+    "line": "product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk",
+    "src": "product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk",
+    "dst": "product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk",
+    "found": null
+  },
+  {
+    "line": "product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk",
+    "src": "product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk",
+    "dst": "product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk",
+    "found": null
+  },
+  {
+    "line": "system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml",
+    "src": "system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml",
+    "dst": "system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/com.android.hotwordenrollment.common.util.jar",
+    "src": "system_ext/framework/com.android.hotwordenrollment.common.util.jar",
+    "dst": "system_ext/framework/com.android.hotwordenrollment.common.util.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/bin/vtservice",
+    "src": "system_ext/bin/vtservice",
+    "dst": "system_ext/bin/vtservice",
+    "found": null
+  },
+  {
+    "line": "system_ext/etc/init/init.vtservice.rc",
+    "src": "system_ext/etc/init/init.vtservice.rc",
+    "dst": "system_ext/etc/init/init.vtservice.rc",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-common.jar:system/framework/mediatek-common.jar",
+    "src": "system_ext/framework/mediatek-common.jar",
+    "dst": "system/framework/mediatek-common.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-framework.jar:system/framework/mediatek-framework.jar",
+    "src": "system_ext/framework/mediatek-framework.jar",
+    "dst": "system/framework/mediatek-framework.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-ims-base.jar:system/framework/mediatek-ims-base.jar",
+    "src": "system_ext/framework/mediatek-ims-base.jar",
+    "dst": "system/framework/mediatek-ims-base.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-ims-common.jar:system/framework/mediatek-ims-common.jar",
+    "src": "system_ext/framework/mediatek-ims-common.jar",
+    "dst": "system/framework/mediatek-ims-common.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-ims-extension-plugin.jar:system/framework/mediatek-ims-extension-plugin.jar",
+    "src": "system_ext/framework/mediatek-ims-extension-plugin.jar",
+    "dst": "system/framework/mediatek-ims-extension-plugin.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-telecom-common.jar:system/framework/mediatek-telecom-common.jar",
+    "src": "system_ext/framework/mediatek-telecom-common.jar",
+    "dst": "system/framework/mediatek-telecom-common.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-telephony-base.jar:system/framework/mediatek-telephony-base.jar",
+    "src": "system_ext/framework/mediatek-telephony-base.jar",
+    "dst": "system/framework/mediatek-telephony-base.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/framework/mediatek-telephony-common.jar:system/framework/mediatek-telephony-common.jar",
+    "src": "system_ext/framework/mediatek-telephony-common.jar",
+    "dst": "system/framework/mediatek-telephony-common.jar",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libcomutils.so",
+    "src": "system_ext/lib64/libcomutils.so",
+    "dst": "system_ext/lib64/libcomutils.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libimsma.so",
+    "src": "system_ext/lib64/libimsma.so",
+    "dst": "system_ext/lib64/libimsma.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libimsma_adapt.so",
+    "src": "system_ext/lib64/libimsma_adapt.so",
+    "dst": "system_ext/lib64/libimsma_adapt.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libimsma_rtp.so",
+    "src": "system_ext/lib64/libimsma_rtp.so",
+    "dst": "system_ext/lib64/libimsma_rtp.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libimsma_socketwrapper.so",
+    "src": "system_ext/lib64/libimsma_socketwrapper.so",
+    "dst": "system_ext/lib64/libimsma_socketwrapper.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libmtk_vt_service.so",
+    "src": "system_ext/lib64/libmtk_vt_service.so",
+    "dst": "system_ext/lib64/libmtk_vt_service.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libmtk_vt_wrapper.so",
+    "src": "system_ext/lib64/libmtk_vt_wrapper.so",
+    "dst": "system_ext/lib64/libmtk_vt_wrapper.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libsignal.so",
+    "src": "system_ext/lib64/libsignal.so",
+    "dst": "system_ext/lib64/libsignal.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libsink.so:system_ext/lib64/libsink-mtk.so;FIX_SONAME",
+    "src": "system_ext/lib64/libsink.so",
+    "dst": "system_ext/lib64/libsink-mtk.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libsource.so",
+    "src": "system_ext/lib64/libsource.so",
+    "dst": "system_ext/lib64/libsource.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libvcodec_cap.so",
+    "src": "system_ext/lib64/libvcodec_cap.so",
+    "dst": "system_ext/lib64/libvcodec_cap.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libvcodec_capenc.so",
+    "src": "system_ext/lib64/libvcodec_capenc.so",
+    "dst": "system_ext/lib64/libvcodec_capenc.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/libvt_avsync.so",
+    "src": "system_ext/lib64/libvt_avsync.so",
+    "dst": "system_ext/lib64/libvt_avsync.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/vendor.mediatek.hardware.videotelephony-V1-ndk.so",
+    "src": "system_ext/lib64/vendor.mediatek.hardware.videotelephony-V1-ndk.so",
+    "dst": "system_ext/lib64/vendor.mediatek.hardware.videotelephony-V1-ndk.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/lib64/vendor.mediatek.hardware.videotelephony@1.0.so",
+    "src": "system_ext/lib64/vendor.mediatek.hardware.videotelephony@1.0.so",
+    "dst": "system_ext/lib64/vendor.mediatek.hardware.videotelephony@1.0.so",
+    "found": null
+  },
+  {
+    "line": "system_ext/priv-app/ImsService/ImsService.apk",
+    "src": "system_ext/priv-app/ImsService/ImsService.apk",
+    "dst": "system_ext/priv-app/ImsService/ImsService.apk",
+    "found": null
+  }
+]
