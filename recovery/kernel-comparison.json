@@ -1,10 +1,11 @@
 {
-  "source_boot_kernel_git_blob_sha1": "79202e3001259cce1d0f89f8a30e8e16edba83a5",
+  "source_boot_kernel_git_blob_sha1": "6b8067cbf16ab79d7a8edbf4f1ad06ddac398822",
   "remote_repository": "xaveroprjkt/device_xiaomi_emerald-kernel",
   "branch": "lineage-23.2",
   "remote_kernel_blob_sha1": "6b8067cbf16ab79d7a8edbf4f1ad06ddac398822",
   "remote_kernel_bytes": 16716940,
-  "source_kernel_bytes": 16691629,
-  "matches_remote_kernel": false,
-  "scope": "Byte identity of kernel only; no module or device boot compatibility claim."
+  "source_kernel_bytes": 16716940,
+  "matches_remote_kernel": true,
+  "scope": "Byte identity of kernel only; no module or device boot compatibility claim.",
+  "source_kernel_version": "Linux version 5.10.257-HayaseYuuka-v4.2-MillenniumTeam+"
 }

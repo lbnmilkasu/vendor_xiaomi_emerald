@@ -1,7 +1,8 @@
 {
-  "vendor_image_sha256": "d30ce5576c10e6669ad38d27123ae914f35ed786b5effdc58bbe72c81d623d57",
+  "vendor_image_sha256": "2be0f1c11dc869b7f5abfd1cc125327464d58e23a586efb47cae55b56290bb80",
   "device_commit": "1d0b28d97f48852f7f298e6e5eb8a6a93fba29b2",
   "extract_utils_commit": "dabc024b3942caf2dc8678942bf0c901715d7f9c",
-  "system_ext_image_sha256": "5bd1d1481228dd077481ae9d28f2579d632a2fd7429953353b8202d933c0d7aa",
-  "product_image_sha256": "51ba36f17f95aa191d846520cca76cff095c822898c15fcb7002acad1d9fb2a1"
+  "system_ext_image_sha256": "12860b710decc8c60edab294faf1f80f2c6301e048791268f52fd6e9e8897787",
+  "product_image_sha256": "555466947494f34e6c0af23ac72ea9f857499cc09e1aeff8bdd8afee08c64890",
+  "system_image_sha256": "e5a22bda500cf8e6db79e498602ed6bcdb1bebc6d8a8a2f979e3c5d63391d1a0"
 }

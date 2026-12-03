@@ -1,11 +1,11 @@
 {
-  "recovered_unique_files": 1962,
-  "build_references": 1962,
-  "modules": 1237,
+  "recovered_unique_files": 1976,
+  "build_references": 1976,
+  "modules": 1247,
   "integrity_errors": [],
-  "missing_from_original_list": 14,
+  "missing_from_original_list": 0,
   "firmware_recovered": true,
   "firmware_files": 11,
-  "status": "INCOMPLETE",
+  "status": "STATIC_CHECKS_ONLY",
   "scope": "No Android build or boot test performed. Integrity does not imply completeness or bootability."
 }

@@ -1,7 +1,22 @@
 {
   "image_count": 21,
-  "previously_recovered_image_changes": [],
-  "source_audio_patch_check": "passed",
-  "phone_boot_test": false,
-  "android_build_test": false
+  "changed_images": [
+    "boot.img",
+    "product.img",
+    "system.img",
+    "system_ext.img",
+    "vbmeta.img",
+    "vbmeta_system.img",
+    "vbmeta_vendor.img",
+    "vendor.img",
+    "vendor_boot.img",
+    "vendor_dlkm.img"
+  ],
+  "blob_comparison": {
+    "identical": 1959,
+    "newly_found": 14,
+    "changed": 3
+  },
+  "android_build_test": false,
+  "phone_boot_test": false
 }

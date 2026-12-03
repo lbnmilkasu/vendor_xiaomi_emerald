@@ -1,4 +1,4 @@
-# Installed Android 17 blobs; already patched. Do not reapply stock fixups.
+# Installed Android 17 blobs from the supplied build.
 vendor/lib64/libaal_cust.so|cc3001e84a20f18b7a23681eca9168e4e8bcb914
 vendor/lib64/libaal_key.so|02f1a6a1e7a474d8a6e9ff1655c5b4f34c386879
 vendor/lib64/libaal_mtk.so|87b2aef020255a250a75a6a60e45df9473e3eb54
@@ -51,6 +51,11 @@ vendor/lib64/libspeech_enh_lib.so|bfec9d38fe408f39b8aae295b3ad63bb6ef1c3e4
 vendor/lib64/libspeechparser_vendor.so|c11fb29837e6eed397ca29493cb60321ffd76510
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so|efc62db6d5e952150b516ba8a0256569bd5d39a9
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so|c828dcf49fb89248cf31e4bbc43e52878d6db239
+vendor/etc/misound_res.bin|17b6242c601653b2ce3488c37a1ba195c65c7a6d
+vendor/etc/misound_res_headphone.bin|a1353095e8acaab936d4d6c2ca77c9f62bdb1b6c
+vendor/etc/misound_res_spk.bin|274be6faca0fb3f6a1ff08f6d233cf3e40a6527c
+vendor/lib64/libmisound.so|5432221d25779708853efcfc992b213b3cc0da4a
+vendor/lib64/soundfx/libmisoundfx.so|6ef0706aa6179be12981140eb16d568a4a679fe3
 vendor/etc/AudioLog_dynamic.xml|c75d05b05491b6a72850382aec7ba292cb25c3fd
 vendor/etc/audio_param/AudioParamOptions_mgvi.xml|66007961775e6b2f1b5f016e115f2f44dc05830d
 vendor/etc/audio_param/AudioParamOptions_vext.xml|6828d4a5967ba0f2ff264a11b6982f4d8a004e92
@@ -1419,7 +1424,7 @@ vendor/lib64/libdlbdsservice.so|e3a7973b4cf36ce98998ecb4cb7a049d60de32e5
 vendor/lib64/soundfx/libswdap.so|382137757c1c32c0b6c69e4dd54d2888907a79ca
 vendor/lib64/vendor.dolby.hardware.dms@2.0-impl.so|d0cf6b19fdcdbb1015a68ef90e3e32d40cf7253e
 vendor/lib64/vendor.dolby.hardware.dms@2.0.so|c97a8e87354a36f7fbacd783d403a8e8a89e5c38
-system_ext/app/EngineerMode/EngineerMode.apk|032b996860ba6b9915cda519d94a299af2ec78ab
+system_ext/app/EngineerMode/EngineerMode.apk|d457dbfdf3e364b25c547d931f5468694c9fd79d
 system_ext/lib64/libaudiotoolkit.so;DISABLE_CHECKELF|d6d801fd1a2cb76561cd45773f73b0d7eaeb501c
 system_ext/lib64/libem_aoltest_jni.so;DISABLE_CHECKELF|dd56c29aadc7f5f756cc8c4bebcdd0ca2235c6c4
 system_ext/lib64/libem_audio_jni.so;DISABLE_CHECKELF|00b4805f810371737e04df743b1a124fccf7a76a
@@ -1587,10 +1592,19 @@ vendor/etc/mpe.conf|9f2b8865184f45654245fdcd7c63e48b8dbe5eab
 vendor/etc/slp_conf|8e0eeb966b5f1f2d506342aae276cbf3cd115039
 vendor/bin/hw/mt6789/android.hardware.graphics.allocator@4.0-service-mediatek.mt6789|1a3415783c5cdd2ec5e81e20767b5c6a0e86f1fc
 vendor/etc/meow.cfg|59b2389725cc6805794fc4d1febbb5d6aa88e042
+vendor/lib/egl/egl.cfg|e9cf0173f529306ae3bf95a91d8ac221745968d0
+vendor/lib64/egl/libGLES_meow.so|f8b50af00a559a3f68377d3bdd02c980cb6fa072
+vendor/lib64/egl/libMEOW_data.so|5c5c280f8fef06a5c6094001f442192ee3f732ce
+vendor/lib64/egl/libMEOW_gift.so|6b1fc6c2d9a579f753cc67f33de79472a0e0244b
+vendor/lib64/egl/libMEOW_qt.so|b9525e6f84378dbcf7b7a54497f63b89b981f352
+vendor/lib64/egl/libMEOW_trace.so|480d0dc8e32ebfd9597f8580ac315738eff4587f
 vendor/lib64/hw/hwcomposer.mtk_common.so|ae409123247ebeed528be7a45e718e27a5142b35
 vendor/lib64/hw/mt6789/android.hardware.graphics.allocator@4.0-impl-mediatek.so|8f544c2505b0f76ba3ee03c9ab1e5095b0b6be15
 vendor/lib64/hw/mt6789/android.hardware.graphics.mapper@4.0-impl-mediatek.so|8aeaa73b6c677a3b8ec13160856075990f752eae
 vendor/lib64/hw/mt6789/gralloc.common.so|126b5c64e24f16caf5dea328e72b34796b6c4593
+vendor/lib64/libDefaultFpsActor.so|077becdfc47e0daa0a557fe6065946445ac381df
+vendor/lib64/libFrameRecord.so|80957958a2dc6928a6ff59c02a2673e5419a62aa
+vendor/lib64/libNoFpsActor.so|1284fd7148df01858337fd57c87ddf74dc015fd9
 vendor/lib64/libOpenCL.so|daa2b19c2ebdbc6a78db83f50495d4db497777e8
 vendor/lib64/libcomposer_ext.so|7041d4d341f05aa869360b593894cecfafbdc0ae
 vendor/lib64/libged.so|15dd116e7e78db27c83182e60e2f596d8664a198
@@ -1621,8 +1635,8 @@ vendor/lib64/mt6789/arm.graphics-V3-ndk.so|34a267b511f2ac56573c2ea66deee9cb739ea
 vendor/lib64/libarm_egl_properties_sysprop.so|a5b4216f63c4539a1a95379a38aee8c94bd39548
 vendor/lib64/libarm_gralloc_properties_sysprop.so|76e7e5f8d879afc15e17902c87acfb33fed9bef6
 vendor/lib64/liblibarm_mali_config_sysprops.so|eca4cde8c0b75288a8af6a63a2edb2b47f58b163
-product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk|cbc42521e993c505565397c9012c27501bb0a417
-product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk|7fa04f0cc273cf3b943b4d46aafaa46a23a4b064
+product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk|9ae19bbab3f5a985fcee2045f7ed44bc9a506439
+product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk|5e319111ad93466fec300a8d59eab08c213a7fe3
 system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml|01b74943dc0ae9353883298d36fba94128536c9e
 system_ext/framework/com.android.hotwordenrollment.common.util.jar|8440183961bc153a5acfd4da5fc4dc0e5841022d
 vendor/bin/hw/android.hardware.security.keymint@1.0-service.mitee|b69a61b4eefc7af1ae180bb0119a8d0957f7d903
