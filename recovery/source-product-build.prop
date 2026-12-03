@@ -1,0 +1,134 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.product.brand=Redmi
+ro.product.product.device=emerald
+ro.product.product.manufacturer=xiaomi
+ro.product.product.model=23117RA68G
+ro.product.product.name=infinity_emerald
+ro.product.model_for_attestation=23117RA68G
+ro.product.brand_for_attestation=Redmi
+ro.product.name_for_attestation=emerald_global
+ro.product.device_for_attestation=emerald
+ro.product.manufacturer_for_attestation=xiaomi
+ro.product.build.date=Fri Oct 16 22:32:08 UTC 2026
+ro.product.build.date.utc=1792189928
+ro.product.build.fingerprint=Redmi/emerald_global/emerald:15/AP3A.240905.015.A2/OS2.0.208.0.VNFMIXM:user/release-keys
+ro.product.build.id=CP2A.260605.016
+ro.product.build.uuid=tn-uGF275riZHnilqJLhanjSTCgYrmYSXxml5-ttA9o
+ro.product.build.tags=release-keys
+ro.product.build.type=user
+ro.product.build.version.incremental=1792189928
+ro.product.build.version.release=17
+ro.product.build.version.release_or_codename=17
+ro.product.build.version.sdk=37
+ro.product.build.version.sdk_full=37.0
+####################################
+# from gen_build_prop.py:generate_build_info
+####################################
+# begin build properties
+ro.build.fingerprint=Redmi/emerald_global/emerald:15/AP3A.240905.015.A2/OS2.0.208.0.VNFMIXM:user/release-keys
+ro.build.id=CP2A.260605.016
+ro.build.uuid=tn-uGF275riZHnilqJLhanjSTCgYrmYSXxml5-ttA9o
+ro.build.display.id=CP2A.260605.016 release-keys
+ro.build.version.incremental=1792189928
+ro.build.version.sdk=37
+ro.build.version.sdk_full=37.0
+ro.build.version.preview_sdk=0
+ro.build.version.preview_sdk_fingerprint=REL
+ro.build.version.codename=REL
+ro.build.version.all_codenames=REL
+ro.build.version.known_codenames=Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake,VanillaIceCream,Baklava,CANARY,CinnamonBun
+ro.build.version.release=17
+ro.build.version.release_or_codename=17
+ro.build.version.release_or_preview_display=17
+ro.build.version.security_patch=2026-10-01
+ro.build.version.base_os=
+ro.build.version.min_supported_target_sdk=28
+ro.build.date=Fri Oct 16 22:32:08 UTC 2026
+ro.build.date.utc=1792189928
+ro.build.type=user
+ro.build.user=android-build
+ro.build.host=r-ae9e1a271dd20a5b-m0sq
+ro.build.tags=release-keys
+ro.build.flavor=infinity_emerald-user
+ro.infinity.device=emerald
+# ro.product.cpu.abi and ro.product.cpu.abi2 are obsolete,
+# use ro.product.cpu.abilist instead.
+ro.product.cpu.abi=arm64-v8a
+ro.product.locale=en-US
+ro.wifi.channels=
+# Do not try to parse description or thumbprint
+ro.build.description=infinity_emerald-user 17 CP2A.260605.016 eng.androi release-keys
+# end build properties
+####################################
+# from device/xiaomi/emerald/product.prop
+####################################
+# Skia tracing
+debug.hwui.skia_tracing_enabled=false
+debug.hwui.skia_use_perfetto_track_events=false
+# RKP
+remote_provisioning.hostname=remoteprovisioning.googleapis.com
+# Netflix
+ro.netflix.channel=004ee050-1a17-11e9-bb61-6f1da27fb55b
+ro.netflix.signup=1
+####################################
+# from variable ADDITIONAL_PRODUCT_PROPERTIES
+####################################
+dalvik.vm.systemservercompilerfilter=speed-profile
+ro.product.page_size=4096
+ro.build.characteristics=default
+ro.product.ab_ota_partitions=boot,dpm,gz,lk,mcupm,md1img,pi_img,preloader_raw,product,scp,spmfw,sspm,system,system_ext,tee,vbmeta,vbmeta_system,vbmeta_vendor,vendor,vendor_boot,vendor_dlkm
+ro.product.cpu.pagesize.max=4096
+ro.dalvik.vm.enable_uffd_gc=true
+####################################
+# from variable PRODUCT_PRODUCT_PROPERTIES
+####################################
+persist.wm.extensions.enabled=true
+ro.com.google.clientidbase=android-xiaomi
+persist.sys.strictmode.disable=true
+persist.sys.activity_anim_perf_override=false
+ro.ota.allow_downgrade=true
+ro.control_privapp_permissions=log
+debug.graphics.game_default_frame_rate.disabled=true
+persist.sys.ax_emoji_style=android
+dalvik.vm.debug.alloc=0
+ro.error.receiver.system.apps=com.google.android.gms
+ro.atrace.core.services=com.google.android.gms,com.google.android.gms.ui,com.google.android.gms.persistent
+ro.com.google.ime.theme_id=5
+ro.opa.eligible_device=true
+ro.com.android.wifi-watchlist=GoogleGuest
+drm.service.enabled=true
+persist.sys.dun.override=0
+persist.sys.disable_rescue=true
+ro.input.video_enabled=false
+persist.sys.disable_rescue=true
+remote_provisioning.enable_rkpd=true
+remote_provisioning.hostname=remoteprovisioning.googleapis.com
+ro.storage_manager.enabled=true
+ro.boot.wificountrycode=00
+ro.input.video_enabled=false
+dalvik.vm.systemuicompilerfilter=speed
+debug.sf.enable_transaction_tracing=false
+ro.infinity.android.version=17
+ro.infinity.build.version=Project_Infinity-X-4.1-emerald-16.10.2026
+ro.infinity.build.status=UNOFFICIAL
+ro.modversion=Project_Infinity-X-4.1-emerald-16.10.2026
+ro.infinity.build.date=16.10.2026
+ro.infinity.buildtype=UNOFFICIAL
+ro.infinity.fingerprint=Project_Infinity//emerald/16.10.2026
+ro.infinity.device=emerald
+ro.infinity.version=4.1
+ro.infinity.maintainer=itsmeexaveroo.
+media.recorder.show_manufacturer_and_model=true
+ro.support_one_handed_mode=true
+net.tethering.noprovisioning=true
+ro.com.android.mobiledata=false
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+persist.vendor.vilte_support=1
+persist.vendor.ims_support=1
+persist.vendor.volte_support=1
+# end of file

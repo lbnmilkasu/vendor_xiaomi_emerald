@@ -1,0 +1,10 @@
+{
+  "recovered_unique_files": 1962,
+  "build_references": 1962,
+  "modules": 1237,
+  "integrity_errors": [],
+  "missing_from_original_list": 14,
+  "firmware_recovered": false,
+  "status": "INCOMPLETE",
+  "scope": "No Android build or boot test performed. Integrity does not imply completeness or bootability."
+}

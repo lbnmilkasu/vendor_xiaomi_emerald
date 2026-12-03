@@ -1,0 +1,86 @@
+[
+  {
+    "line": "vendor/etc/misound_res.bin",
+    "src": "vendor/etc/misound_res.bin",
+    "dst": "vendor/etc/misound_res.bin",
+    "source": null
+  },
+  {
+    "line": "vendor/etc/misound_res_headphone.bin",
+    "src": "vendor/etc/misound_res_headphone.bin",
+    "dst": "vendor/etc/misound_res_headphone.bin",
+    "source": null
+  },
+  {
+    "line": "vendor/etc/misound_res_spk.bin",
+    "src": "vendor/etc/misound_res_spk.bin",
+    "dst": "vendor/etc/misound_res_spk.bin",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/libmisound.so",
+    "src": "vendor/lib64/libmisound.so",
+    "dst": "vendor/lib64/libmisound.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/soundfx/libmisoundfx.so",
+    "src": "vendor/lib64/soundfx/libmisoundfx.so",
+    "dst": "vendor/lib64/soundfx/libmisoundfx.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib/egl/egl.cfg",
+    "src": "vendor/lib/egl/egl.cfg",
+    "dst": "vendor/lib/egl/egl.cfg",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/egl/libGLES_meow.so",
+    "src": "vendor/lib64/egl/libGLES_meow.so",
+    "dst": "vendor/lib64/egl/libGLES_meow.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/egl/libMEOW_data.so",
+    "src": "vendor/lib64/egl/libMEOW_data.so",
+    "dst": "vendor/lib64/egl/libMEOW_data.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/egl/libMEOW_gift.so",
+    "src": "vendor/lib64/egl/libMEOW_gift.so",
+    "dst": "vendor/lib64/egl/libMEOW_gift.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/egl/libMEOW_qt.so",
+    "src": "vendor/lib64/egl/libMEOW_qt.so",
+    "dst": "vendor/lib64/egl/libMEOW_qt.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/egl/libMEOW_trace.so",
+    "src": "vendor/lib64/egl/libMEOW_trace.so",
+    "dst": "vendor/lib64/egl/libMEOW_trace.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/libDefaultFpsActor.so",
+    "src": "vendor/lib64/libDefaultFpsActor.so",
+    "dst": "vendor/lib64/libDefaultFpsActor.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/libFrameRecord.so",
+    "src": "vendor/lib64/libFrameRecord.so",
+    "dst": "vendor/lib64/libFrameRecord.so",
+    "source": null
+  },
+  {
+    "line": "vendor/lib64/libNoFpsActor.so",
+    "src": "vendor/lib64/libNoFpsActor.so",
+    "dst": "vendor/lib64/libNoFpsActor.so",
+    "source": null
+  }
+]

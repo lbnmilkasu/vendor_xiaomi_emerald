@@ -1,0 +1,46 @@
+# emerald vendor recovery — lineage-24.0 / Android 17
+
+STATUS: INCOMPLETE — reconstruction from rom/vendor.img, system_ext.img and product.img; remaining vendor blobs and firmware are unavailable.
+
+Recovered 1962 unique files (1963 original list entries, including one duplicate).
+The supplied image reports Android 17 / SDK 37 and was built on 2026-10-16.
+Its fingerprint retains the stock Android 15 string; the fingerprint alone does not identify its runtime version.
+
+Generated Android.bp, Android.mk, emerald-vendor.mk and BoardConfigVendor.mk using LineageOS extract-utils lineage-24.0. The source device tree is xaveroprjkt/device_xiaomi_emerald lineage-24.0; exact commits and the source image SHA-256 are recorded in recovery/sources.json.
+
+Blobs were copied from their installed destination paths without reapplying stock-ROM blob fixups. Renamed libraries already have the expected SONAME. The device extraction script's dependency-name mappings were retained. This repository does not reconstruct the deleted repository's Git history.
+
+## Missing inputs
+
+14 entries from the current device list were not found; see recovery/missing-files.json.
+
+- All 11 requested files outside vendor were recovered from system_ext.img and product.img provided by the user.
+- 14 entries reside in vendor but are absent from the image: five MiSound files, vendor/lib/egl/egl.cfg, five MEOW graphics libraries, and three FPS actor/record libraries. No same-name or unrelated-ROM substitutes were used.
+- All eleven radio firmware images in the original proprietary-firmware list are unavailable. BoardConfigVendor.mk and Android.mk therefore contain no firmware packaging rules. This is an explicit omission, not proof that arbitrary installed firmware is suitable. Supply the source ROM's firmware images to restore its packaging rules.
+
+The device audio_effects.xml references libmisoundfx.so, and aurisys_config.xml references libmisound.so. Therefore absent MiSound files are relevant to runtime even though none of the recovered ELF files directly lists them in DT_NEEDED. Obtain the exact blobs or deliberately adapt and test the audio configuration; do not assume silent omission is a fix.
+
+## Checks performed
+
+- SHA-256 verification for every recovered blob.
+- All generated blob references are checked by recovery/verify.py; see recovery/verification.json for current counts.
+- ELF files were parsed and SONAME checked; see recovery/elf-audit.json for current counts.
+- No recovered ELF directly depends by basename on a file in the missing list. This does not validate dynamically loaded plugins, symbol versions, VINTF, SELinux, or all dependencies provided by Android source.
+- No complete Android build or phone boot test was performed. Kernel/firmware compatibility has not been established for this reconstruction.
+
+## Use and regenerate
+
+Place this directory at vendor/xiaomi/emerald in a matching Android source tree. Keep the standalone vendor/mediatek/ims dependency specified by the device tree. No IMS patch from the older Android 16 recovery was applied.
+
+With tools/extract-utils from lineage-24.0, run from the Android root:
+
+```sh
+python3 vendor/xiaomi/emerald/recovery/regenerate.py
+python3 vendor/xiaomi/emerald/recovery/verify.py
+```
+
+verify.py distinguishes integrity success from INCOMPLETE recovery. Its zero exit status means the available files and build references passed integrity checks, not that the original file list is complete.
+
+Do not run stock extract-files.py fixups on these already built ROM blobs. Original lists and extraction script are preserved under recovery for reference. No source image, device-tree audio configuration, or remote repository was modified. Tools were run locally on Windows; actual Android compilation requires the full source and Linux build environment.
+
+Proprietary binaries retain their original owners' licensing terms. No new redistribution rights are implied.
