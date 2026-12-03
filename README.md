@@ -1,6 +1,6 @@
 # emerald vendor recovery — lineage-24.0 / Android 17
 
-STATUS: INCOMPLETE — reconstruction from rom/vendor.img, system_ext.img and product.img; remaining vendor blobs and firmware are unavailable.
+STATUS: INCOMPLETE — reconstruction from rom/vendor.img, system_ext.img and product.img; 14 original vendor-list entries are absent from every searched filesystem image; all 11 firmware images have now been restored.
 
 Recovered 1962 unique files (1963 original list entries, including one duplicate).
 The supplied image reports Android 17 / SDK 37 and was built on 2026-10-16.
@@ -16,9 +16,9 @@ Blobs were copied from their installed destination paths without reapplying stoc
 
 - All 11 requested files outside vendor were recovered from system_ext.img and product.img provided by the user.
 - 14 entries reside in vendor but are absent from the image: five MiSound files, vendor/lib/egl/egl.cfg, five MEOW graphics libraries, and three FPS actor/record libraries. No same-name or unrelated-ROM substitutes were used.
-- All eleven radio firmware images in the original proprietary-firmware list are unavailable. BoardConfigVendor.mk and Android.mk therefore contain no firmware packaging rules. This is an explicit omission, not proof that arbitrary installed firmware is suitable. Supply the source ROM's firmware images to restore its packaging rules.
+- All eleven radio firmware images have been restored from the supplied ROM, with SHA-1-checked packaging rules and AB_OTA_PARTITIONS. Exact bytes and hashes are recorded in recovery/firmware-provenance.json. The lk and preloader images do not match the two old pins in the original device list; the recovered list deliberately pins the actual supplied ROM files and does not claim they are the old pinned versions.
 
-The device audio_effects.xml references libmisoundfx.so, and aurisys_config.xml references libmisound.so. Therefore absent MiSound files are relevant to runtime even though none of the recovered ELF files directly lists them in DT_NEEDED. Obtain the exact blobs or deliberately adapt and test the audio configuration; do not assume silent omission is a fix.
+The device audio_effects.xml references libmisoundfx.so, and aurisys_config.xml references libmisound.so. Therefore absent MiSound files are relevant to runtime even though none of the recovered ELF files directly lists them in DT_NEEDED. The corresponding configurations installed in the supplied ROM do not reference MiSound. An UNAPPLIED patch, recovery/align-audio-with-source-rom.patch, copies the two source-ROM audio configurations into the device tree. This provides an evidence-based way to align with the supplied ROM, but still requires audio testing. The device tree was not modified.
 
 ## Checks performed
 
@@ -44,3 +44,18 @@ verify.py distinguishes integrity success from INCOMPLETE recovery. Its zero exi
 Do not run stock extract-files.py fixups on these already built ROM blobs. Original lists and extraction script are preserved under recovery for reference. No source image, device-tree audio configuration, or remote repository was modified. Tools were run locally on Windows; actual Android compilation requires the full source and Linux build environment.
 
 Proprietary binaries retain their original owners' licensing terms. No new redistribution rights are implied.
+
+## Full image-package review
+
+All 21 supplied images were hashed and their identifiable filesystem/boot/AVB headers inspected. AVB signatures were not cryptographically verified. See recovery/source-images.json. The 14 absent file names were searched in system, system_ext, product and the extracted vendor filesystem; no matches were found. They cannot be recovered byte-for-byte from this package.
+
+The source boot contains 5.10.269-HayaseYuuka-MillenniumTeam-android12-9+. Its compressed kernel is NOT byte-identical to Image.gz currently served by xaveroprjkt/device_xiaomi_emerald-kernel lineage-23.2. See recovery/kernel-comparison.json. The supplied ROM kernel and external branch are distinct choices; this recovery does not establish interchangeability of their modules.
+
+To align audio with the source ROM, from the Android root and only against an unchanged matching device tree:
+
+```sh
+git apply --check vendor/xiaomi/emerald/recovery/align-audio-with-source-rom.patch
+git apply vendor/xiaomi/emerald/recovery/align-audio-with-source-rom.patch
+```
+
+These instructions concern the source configuration difference, not a verified boot fix. No phone partitions were accessed or changed during this full-package review.

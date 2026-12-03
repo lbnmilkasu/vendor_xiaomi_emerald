@@ -1,0 +1,234 @@
+[
+  {
+    "image": "boot.img",
+    "bytes": 67108864,
+    "sha256": "b6f39f514b7556c91545bd7bc813f181b4d7b25f3a64523276b035861ec47204",
+    "boot_header_version": 4,
+    "kernel_sha256": "823e0b1b12a512d07a9b5ca1f5c7eee4c18cadcd46b26a9e08f42f78f37f1fb7",
+    "kernel_versions": [
+      "Linux version 5.10.269-HayaseYuuka-MillenniumTeam-android12-9+ (build-user@build-host) (Android (7284624, based on r416183b) clang version 12.0.5, LLD 12.0.5 (/buildbot/src/android/llvm-toolchain/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee)) #1 SMP PREEMPT Sat Oct 3 22:43:33 UTC 2026"
+    ],
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.boot.os_version": "17",
+        "com.android.build.boot.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.boot.security_patch": "2025-09-01"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "dpm.img",
+    "bytes": 151552,
+    "sha256": "19dbcf91f681fb20faf08dfcc89cbba42ee671449675cec736ff36ed22762e20",
+    "avb": null
+  },
+  {
+    "image": "gz.img",
+    "bytes": 2695168,
+    "sha256": "dd8c12a6267423d566fb6a21a0de355b70de3519a492cc7229b7cf16d4cdaa06",
+    "avb": null
+  },
+  {
+    "image": "lk.img",
+    "bytes": 2781184,
+    "sha256": "1c8d16be7b5ff974251368bc933244fc252b109f5b8d9642e6c4ee7d39768abd",
+    "avb": null
+  },
+  {
+    "image": "mcupm.img",
+    "bytes": 131072,
+    "sha256": "9b2731e9475329bfd56d89c8830c58547e0fee5f7200531e882ffb3fcce6c024",
+    "avb": null
+  },
+  {
+    "image": "md1img.img",
+    "bytes": 52944896,
+    "sha256": "ea55e63bbdd9315a46511ac160893d4628a96cff266fd84be1ad6f8d25fa715c",
+    "avb": null
+  },
+  {
+    "image": "pi_img.img",
+    "bytes": 16384,
+    "sha256": "bb50bc9122ac83e6ac53ddbb1deb41928f01e04cac74a893c1eec525a980ba16",
+    "avb": null
+  },
+  {
+    "image": "preloader_raw.img",
+    "bytes": 368640,
+    "sha256": "2dd7a6ff0392841a1bc0cbc36b45650a767eb1bb08f41b4918ecea3a88005676",
+    "avb": null
+  },
+  {
+    "image": "product.img",
+    "bytes": 1861259264,
+    "sha256": "51ba36f17f95aa191d846520cca76cff095c822898c15fcb7002acad1d9fb2a1",
+    "filesystem": "ext4",
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.product.os_version": "17",
+        "com.android.build.product.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.product.security_patch": "2026-10-01"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "scp.img",
+    "bytes": 1433600,
+    "sha256": "e18eaef239763925abbded162cae1526fec323a4cd10f83b720907004b58cc5a",
+    "avb": null
+  },
+  {
+    "image": "spmfw.img",
+    "bytes": 16384,
+    "sha256": "0be0dc41352ca27bc4ec2dcffcd0085829cc480e44a3c988294feb1cc1e54c77",
+    "avb": null
+  },
+  {
+    "image": "sspm.img",
+    "bytes": 724992,
+    "sha256": "6370598038938e1fcaebb389d4e1c541ced44ffbab28fc0731fe6e37e641ab5f",
+    "avb": null
+  },
+  {
+    "image": "system.img",
+    "bytes": 1240043520,
+    "sha256": "83a363a42d56f1c54fd2fc0aa6b03de517cc3a62ce6853779c3fde8e3cff76d4",
+    "filesystem": "ext4",
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.system.os_version": "17",
+        "com.android.build.system.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.system.security_patch": "2026-10-01"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "system_ext.img",
+    "bytes": 1298329600,
+    "sha256": "5bd1d1481228dd077481ae9d28f2579d632a2fd7429953353b8202d933c0d7aa",
+    "filesystem": "ext4",
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.system_ext.os_version": "17",
+        "com.android.build.system_ext.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.system_ext.security_patch": "2026-10-01"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "tee.img",
+    "bytes": 3301376,
+    "sha256": "89ea1f908f8357f9fa8e9942d7f97040c7982f1ebb361afbab7047f6a2dfa34b",
+    "avb": null
+  },
+  {
+    "image": "vbmeta.img",
+    "bytes": 8192,
+    "sha256": "d9003606f519f9ac991d3e36c86526fe850580c8f4ee5d1ab77a8159fba27f02",
+    "avb": {
+      "flags": 1,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.dtbo.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.vendor_boot.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "vbmeta_system.img",
+    "bytes": 4096,
+    "sha256": "75b216addd25c0aef0673ffb1c3787b0dc77769fd74fedd82c956606c272f05d",
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.product.os_version": "17",
+        "com.android.build.product.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.product.security_patch": "2026-10-01",
+        "com.android.build.system.os_version": "17",
+        "com.android.build.system.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.system.security_patch": "2026-10-01",
+        "com.android.build.system_ext.os_version": "17",
+        "com.android.build.system_ext.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.system_ext.security_patch": "2026-10-01"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "vbmeta_vendor.img",
+    "bytes": 4096,
+    "sha256": "de6eaf1ba2356fb1bfb793d7de8703bd919c2ea20eef4b13c21df0956dca5ea0",
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.vendor.os_version": "17",
+        "com.android.build.vendor.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.vendor.security_patch": "2025-09-01",
+        "com.android.build.vendor_dlkm.os_version": "17",
+        "com.android.build.vendor_dlkm.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "vendor.img",
+    "bytes": 501686272,
+    "sha256": "d30ce5576c10e6669ad38d27123ae914f35ed786b5effdc58bbe72c81d623d57",
+    "filesystem": "EROFS",
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.vendor.os_version": "17",
+        "com.android.build.vendor.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys",
+        "com.android.build.vendor.security_patch": "2025-09-01"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "vendor_boot.img",
+    "bytes": 67108864,
+    "sha256": "0404d1eb1540fcf875db8b6ceb463e220268ef99b0af31ecf6989fe76a8ed0a2",
+    "vendor_boot_header_version": 4,
+    "page_size": 4096,
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.vendor_boot.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  },
+  {
+    "image": "vendor_dlkm.img",
+    "bytes": 11497472,
+    "sha256": "4c9917d69292f7acaef79ecd906d9bf64c2f06129fbca3d826512e420ee89142",
+    "filesystem": "EROFS",
+    "avb": {
+      "flags": 0,
+      "rollback_index": 0,
+      "properties": {
+        "com.android.build.vendor_dlkm.os_version": "17",
+        "com.android.build.vendor_dlkm.fingerprint": "Redmi/infinity_emerald/emerald:17/CP2A.260605.016/eng.androi:userdebug/release-keys"
+      },
+      "scope": "Parsed only; signatures not cryptographically verified."
+    }
+  }
+]

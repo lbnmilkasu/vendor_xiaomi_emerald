@@ -1,0 +1,16 @@
+[
+  {
+    "path": "device/xiaomi/emerald/configs/audio/audio_effects.xml",
+    "source": "recovery-dump/vendor/etc/audio_effects.xml",
+    "sha256": "1c36f779639482fe8b236ad842d07b02100bc13fc94c5235412fe3b930858ed3",
+    "source_mentions_misound": false,
+    "device_mentions_misound": true
+  },
+  {
+    "path": "device/xiaomi/emerald/configs/audio/aurisys_config.xml",
+    "source": "recovery-dump/vendor/etc/aurisys_config.xml",
+    "sha256": "11dd6866ca951cd790506a5cd772a70c807d2c2019688651176bf6aeca801604",
+    "source_mentions_misound": false,
+    "device_mentions_misound": true
+  }
+]

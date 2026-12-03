@@ -1,0 +1,101 @@
+[
+  {
+    "path": "radio/dpm.img",
+    "source": "rom/dpm.img",
+    "sha256": "19dbcf91f681fb20faf08dfcc89cbba42ee671449675cec736ff36ed22762e20",
+    "sha1": "c6a1ccd25506ddd4bde8f5ae424f4dc85d76d3b2",
+    "original_spec": "dpm.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/gz.img",
+    "source": "rom/gz.img",
+    "sha256": "dd8c12a6267423d566fb6a21a0de355b70de3519a492cc7229b7cf16d4cdaa06",
+    "sha1": "ae714d5ca3515a323ddde065ebb39cf7311d9799",
+    "original_spec": "gz.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/lk.img",
+    "source": "rom/lk.img",
+    "sha256": "1c8d16be7b5ff974251368bc933244fc252b109f5b8d9642e6c4ee7d39768abd",
+    "sha1": "d43846036c55525b151263155785fe51ef9cf67c",
+    "original_spec": "lk_fenrir.img:lk.img;AB|b6eef4fdd3d8174897dcbb170d8f92d214f5140d",
+    "original_pinned_sha1": "b6eef4fdd3d8174897dcbb170d8f92d214f5140d",
+    "matches_original_pin": false
+  },
+  {
+    "path": "radio/mcupm.img",
+    "source": "rom/mcupm.img",
+    "sha256": "9b2731e9475329bfd56d89c8830c58547e0fee5f7200531e882ffb3fcce6c024",
+    "sha1": "a424a4a11e9ef48af104466c6fce6bebf95f1d9c",
+    "original_spec": "mcupm.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/md1img.img",
+    "source": "rom/md1img.img",
+    "sha256": "ea55e63bbdd9315a46511ac160893d4628a96cff266fd84be1ad6f8d25fa715c",
+    "sha1": "c95cab1897d14f6fa83bab65ad811b8750ee6239",
+    "original_spec": "md1img.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/pi_img.img",
+    "source": "rom/pi_img.img",
+    "sha256": "bb50bc9122ac83e6ac53ddbb1deb41928f01e04cac74a893c1eec525a980ba16",
+    "sha1": "c2234f9da77319f4b831e1d3a35d6910f69c4263",
+    "original_spec": "pi_img.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/preloader_raw.img",
+    "source": "rom/preloader_raw.img",
+    "sha256": "2dd7a6ff0392841a1bc0cbc36b45650a767eb1bb08f41b4918ecea3a88005676",
+    "sha1": "9f9c3dc6a7f8359b421e078e86b57c1da882a5e9",
+    "original_spec": "preloader_emerald.bin:preloader_raw.img;AB|e86f2b23abd36ce050d70b1e6eb553dc073712c5",
+    "original_pinned_sha1": "e86f2b23abd36ce050d70b1e6eb553dc073712c5",
+    "matches_original_pin": false
+  },
+  {
+    "path": "radio/scp.img",
+    "source": "rom/scp.img",
+    "sha256": "e18eaef239763925abbded162cae1526fec323a4cd10f83b720907004b58cc5a",
+    "sha1": "c25c7afbed71284ebc45db022611f540d25848c3",
+    "original_spec": "scp.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/spmfw.img",
+    "source": "rom/spmfw.img",
+    "sha256": "0be0dc41352ca27bc4ec2dcffcd0085829cc480e44a3c988294feb1cc1e54c77",
+    "sha1": "ced8f1dbc66c7b3ccfd9794356164bb79613702e",
+    "original_spec": "spmfw.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/sspm.img",
+    "source": "rom/sspm.img",
+    "sha256": "6370598038938e1fcaebb389d4e1c541ced44ffbab28fc0731fe6e37e641ab5f",
+    "sha1": "39faa6834611a5242788656c409a60c7de72b0f3",
+    "original_spec": "sspm.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  },
+  {
+    "path": "radio/tee.img",
+    "source": "rom/tee.img",
+    "sha256": "89ea1f908f8357f9fa8e9942d7f97040c7982f1ebb361afbab7047f6a2dfa34b",
+    "sha1": "f87f36045afa89b124df6eb1699ed919d1195e04",
+    "original_spec": "tee.img;AB",
+    "original_pinned_sha1": null,
+    "matches_original_pin": null
+  }
+]

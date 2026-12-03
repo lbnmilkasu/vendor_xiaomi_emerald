@@ -19,8 +19,19 @@ for ref in expected-refs:errors.append('Not referenced in build: '+ref)
 names=re.findall(r'^    name: "([^"]+)"',bp,re.M)
 for name,count in Counter(names).items():
     if count>1:errors.append('Duplicate module: '+name)
+firmware_path=OUT/'recovery/firmware-provenance.json'
+firmware=json.loads(firmware_path.read_text()) if firmware_path.exists() else []
+radio_mk=(OUT/'Android.mk').read_text()
+board_mk=(OUT/'BoardConfigVendor.mk').read_text()
+for row in firmware:
+    p=OUT/row['path']
+    if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=row['sha256']:
+        errors.append('Firmware missing/hash mismatch: '+row['path']);continue
+    expected_rule='radio/'+p.name+','+hashlib.sha1(p.read_bytes()).hexdigest()
+    if expected_rule not in radio_mk:errors.append('Firmware rule missing/hash mismatch: '+row['path'])
+    if p.stem not in board_mk:errors.append('Firmware AB partition missing: '+p.stem)
 missing=json.loads((OUT/'recovery/missing-files.json').read_text())
-summary=dict(recovered_unique_files=len(records),build_references=len(refs),modules=len(names),integrity_errors=errors,missing_from_original_list=len(missing),firmware_recovered=False,status='INCOMPLETE' if missing else 'STATIC_CHECKS_ONLY',scope='No Android build or boot test performed. Integrity does not imply completeness or bootability.')
+summary=dict(recovered_unique_files=len(records),build_references=len(refs),modules=len(names),integrity_errors=errors,missing_from_original_list=len(missing),firmware_recovered=len(firmware)==11,firmware_files=len(firmware),status='INCOMPLETE' if missing else 'STATIC_CHECKS_ONLY',scope='No Android build or boot test performed. Integrity does not imply completeness or bootability.')
 (OUT/'recovery/verification.json').write_text(json.dumps(summary,indent=2)+'\n')
 print(json.dumps(summary,indent=2))
 raise SystemExit(1 if errors else 0)

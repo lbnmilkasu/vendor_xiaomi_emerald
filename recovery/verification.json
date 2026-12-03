@@ -4,7 +4,8 @@
   "modules": 1237,
   "integrity_errors": [],
   "missing_from_original_list": 14,
-  "firmware_recovered": false,
+  "firmware_recovered": true,
+  "firmware_files": 11,
   "status": "INCOMPLETE",
   "scope": "No Android build or boot test performed. Integrity does not imply completeness or bootability."
 }
